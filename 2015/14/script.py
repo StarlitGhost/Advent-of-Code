@@ -1,5 +1,5 @@
 import sys
-from pprint import pprint
+# from pprint import pprint
 
 
 def calculate(reindeer, race_time):
@@ -15,6 +15,7 @@ def calculate(reindeer, race_time):
         else:
             distances[name] += dist_per_rest
     return distances
+
 
 def score(reindeer, race_time):
     scores = {name: 0 for name in reindeer}
@@ -44,10 +45,10 @@ if __name__ == '__main__':
 
     # p1
     distances = calculate(reindeer, race_time)
-    #pprint(distances)
+    # pprint(distances)
     print(max(distances.values()))
 
     # p2
     scores = score(reindeer, race_time)
-    #pprint(scores)
+    # pprint(scores)
     print(max(scores.values()))

@@ -32,10 +32,11 @@ for section in shop_text.split('\n\n'):
     section_name = section[0].split()[0].rstrip(':')
     shop[section_name] = []
     for item in section[1:]:
-        props = ['name','cost','dmg','arm']
+        props = ['name', 'cost', 'dmg', 'arm']
         shop[section_name].append({pair[0]: pair[1] for pair in zip(props, item.split())})
         for prop in props[1:]:
             shop[section_name][-1][prop] = int(shop[section_name][-1][prop])
+
 
 def fight(gear, boss):
     p_hp = 100

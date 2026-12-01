@@ -9,4 +9,5 @@ exclude =
     .eggs
     __pycache__
     .pytest_cache
+    .venv*
     GhostyUtils.egg-info

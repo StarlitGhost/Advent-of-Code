@@ -43,8 +43,8 @@ if __name__ == '__main__':
     print(sum(map(sum, grid)))
 
     # p2
-    turn(0, [0,0], [999,999])
-    #print(sum(map(sum, grid)))
+    turn(0, [0, 0], [999, 999])
+    # print(sum(map(sum, grid)))
 
     for i in inputs:
         bits = i.split()

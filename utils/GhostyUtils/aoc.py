@@ -19,7 +19,6 @@ def __getattr__(name):
 
 
 def _argparser():
-    global _parser
     return _parser
 
 
@@ -32,7 +31,6 @@ def _get_args():
 
 def _get_filename(file: str) -> str:
     global _args
-    global _parser
     _args = _parser.parse_args()
     return _args.filename
 

@@ -11,6 +11,6 @@ if __name__ == '__main__':
 
     # p1
     print(len(combos))
-    
+
     # p2
     print(len(list(filter(lambda l: len(l) == len(combos[0]), combos))))

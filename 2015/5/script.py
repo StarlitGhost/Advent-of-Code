@@ -6,23 +6,23 @@ if __name__ == '__main__':
 
     def p1_nice(s):
         if any(bad in s for bad in ['ab', 'cd', 'pq', 'xy']):
-            #print('bad substr:', s)
+            # print('bad substr:', s)
             return False
         elif len([v.start() for v in re.finditer(r'[aeiou]', s)]) < 3:
-            #print('<3 vowels:', s)
+            # print('<3 vowels:', s)
             return False
         elif not re.search(r'(\w)\1', s):
-            #print('no repeats:', s)
+            # print('no repeats:', s)
             return False
         else:
             return True
 
     def p2_nice(s):
         if not re.search(r'(\w\w)\w*\1', s):
-            #print('no pairs:', s)
+            # print('no pairs:', s)
             return False
         elif not re.search(r'(\w)\w\1', s):
-            #print('no x_x:', s)
+            # print('no x_x:', s)
             return False
         else:
             return True

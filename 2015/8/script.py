@@ -14,7 +14,9 @@ if __name__ == '__main__':
         # even bigger cheats
         escaped = repr(string)
         esc_len += len(escaped) + escaped.count('"')
-        #print(string, len(string), '#', unescaped, len(unescaped), '#', escaped, len(escaped) + escaped.count('"'))
+        # print(string, len(string),
+        #       '#', unescaped, len(unescaped),
+        #       '#', escaped, len(escaped) + escaped.count('"'))
 
     print(lit_len - mem_len)
     print(esc_len - lit_len)

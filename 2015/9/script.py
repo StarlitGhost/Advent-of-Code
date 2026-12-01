@@ -1,5 +1,5 @@
 import sys
-import pprint
+# import pprint
 
 if __name__ == '__main__':
     inputs = (line.rstrip('\n') for line in open(sys.argv[1]))
@@ -18,7 +18,7 @@ if __name__ == '__main__':
         else:
             graph[end][start] = distance
 
-    #pprint.pprint(graph)
+    # pprint.pprint(graph)
 
     def find_paths(graph, start, end, path=[]):
         path = path + [start]
@@ -44,11 +44,12 @@ if __name__ == '__main__':
     longest_path = None
     for start in graph.keys():
         for end in graph.keys():
-            if start == end: continue
+            if start == end:
+                continue
 
             paths = find_paths(graph, start, end)
             paths = list(filter(lambda l: len(l) == len(graph), paths))
-            #pprint.pprint(paths)
+            # pprint.pprint(paths)
 
             for path in paths:
                 len_path = path_len(graph, path)

@@ -1,6 +1,5 @@
 from GhostyUtils import aoc
 from GhostyUtils.vec3 import Vec3
-import math
 import itertools
 
 

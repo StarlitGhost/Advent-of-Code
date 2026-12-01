@@ -1,11 +1,11 @@
 import sys
 import itertools
-from pprint import pprint
 
 
 def build_tables(relationships):
     people = list(relationships.keys())
     return [[people[0]] + list(l) for l in itertools.permutations(people[1:])]
+
 
 def score(table, relationships):
     score = 0
@@ -16,6 +16,7 @@ def score(table, relationships):
         else:
             score += relationships[person][table[0]]
     return score
+
 
 def highest_score(tables, relationships):
     high_score = 0

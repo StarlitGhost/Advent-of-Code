@@ -1,7 +1,6 @@
 from GhostyUtils import aoc
 from GhostyUtils.vec2 import Vec2, Dir
 from GhostyUtils.grid import Grid
-from collections import Counter
 import math
 import pathlib
 from PIL import Image, ImageDraw

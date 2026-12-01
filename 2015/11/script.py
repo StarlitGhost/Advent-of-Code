@@ -28,15 +28,15 @@ class password:
 
     def validate(self):
         if any(c in self.pw for c in self._bad):
-            #print(self, 'rejected: contains iol')
+            # print(self, 'rejected: contains iol')
             return False
 
         if not any(r in str(self) for r in self._runs):
-            #print(self, 'rejected: no runs')
+            # print(self, 'rejected: no runs')
             return False
 
         if not re.search(r'([a-z])\1.*([a-z])\2', str(self)):
-            #print(self, 'rejected: not eough pairs')
+            # print(self, 'rejected: not eough pairs')
             return False
 
         print(self, 'valid!')

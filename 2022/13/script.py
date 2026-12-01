@@ -20,29 +20,36 @@ def indent_s(level):
 
 
 def compare(left, right, indent=0):
-    # print(f'{indent_s(indent)}- Compare {str(left).replace(" ", "")} vs {str(right).replace(" ","")}')
+    # print(f'{indent_s(indent)}- Compare {str(left).replace(" ", "")}'
+    #       f' vs {str(right).replace(" ","")}')
     # both numbers
     if not isinstance(left, list) and not isinstance(right, list):
         # print(f'{indent_s(indent+1)}- Compare {left} vs {right}')
         if left > right:
-            # print(f'{indent_s(indent+2)}- Right side is smaller, so inputs are not in the right order')
+            # print(f'{indent_s(indent+2)}- '
+            #        'Right side is smaller, so inputs are not in the right order')
             return 1
         elif left < right:
-            # print(f'{indent_s(indent+2)}- Left side is smaller, so inputs are in the right order')
+            # print(f'{indent_s(indent+2)}- '
+            #        'Left side is smaller, so inputs are in the right order')
             return -1
         else:
             return 0
 
     # left number, right list
     elif not isinstance(left, list) and isinstance(right, list):
-        # print(f'{indent_s(indent+1)}- Compare {left} vs {str(right).replace(" ","")}')
-        # print(f'{indent_s(indent+2)}- Mixed types; convert left to [{left}] and retry comparison')
+        # print(f'{indent_s(indent+1)}- '
+        #        'Compare {left} vs {str(right).replace(" ","")}')
+        # print(f'{indent_s(indent+2)}- '
+        #        'Mixed types; convert left to [{left}] and retry comparison')
         return compare([left], right, indent+2)
 
     # left list, right number
     elif isinstance(left, list) and not isinstance(right, list):
-        # print(f'{indent_s(indent+1)}- Compare {str(left).replace(" ","")} vs {right}')
-        # print(f'{indent_s(indent+2)}- Mixed types; convert right to [{right}] and retry comparison')
+        # print(f'{indent_s(indent+1)}- '
+        #        'Compare {str(left).replace(" ","")} vs {right}')
+        # print(f'{indent_s(indent+2)}- '
+        #        'Mixed types; convert right to [{right}] and retry comparison')
         return compare(left, [right], indent+2)
 
     # both lists, neither empty

@@ -1,5 +1,6 @@
 from GhostyUtils import aoc
 
+
 def solve(groups, remaining_length, record):
     if not groups:
         # return ['.'*remaining_length]
@@ -25,6 +26,7 @@ def solve(groups, remaining_length, record):
                 arrangements.append(arrangement+arr)
     return arrangements
 
+
 def solutions(record, groups):
     size = len(record)
     sols = solve(groups, size, record)
@@ -40,7 +42,7 @@ def validate_solution(record, solution, record_offset=0):
             continue
         if s != r:
             return False
-    return True 
+    return True
 
 
 def count_solutions(sols, record):

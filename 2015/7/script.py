@@ -1,6 +1,5 @@
 import sys
 import operator
-import itertools
 
 
 def print_line(line):
@@ -13,14 +12,19 @@ def print_line(line):
         case _:
             print(f'{l} -> {output}')
 
+
 def not_16b(val):
     return ~val & 0xffff
 
-ops = {'AND': operator.and_,
-        'OR': operator.or_,
-        'LSHIFT': operator.lshift,
-        'RSHIFT': operator.rshift,
-        'NOT': not_16b}
+
+ops = {
+    'AND': operator.and_,
+    'OR': operator.or_,
+    'LSHIFT': operator.lshift,
+    'RSHIFT': operator.rshift,
+    'NOT': not_16b
+}
+
 
 def wire_value(wv):
     if wv is None:
@@ -29,6 +33,7 @@ def wire_value(wv):
         return wires[wv]
     elif wv.isnumeric():
         return int(wv)
+
 
 def process(line):
     l, op, r, output = line
@@ -50,6 +55,7 @@ def process(line):
                 return True
     return False
 
+
 def simulate(circuit, wires):
     while True:
         wires_done = len(wires)
@@ -61,6 +67,7 @@ def simulate(circuit, wires):
 
     return wires
 
+
 if __name__ == '__main__':
     inputs = (line.rstrip('\n') for line in open(sys.argv[1]))
 
@@ -68,7 +75,7 @@ if __name__ == '__main__':
 
     for line in inputs:
         instr, output = line.split(' -> ')
-        
+
         instr = instr.split(' ')
 
         l, op, r = None, None, None
@@ -89,7 +96,7 @@ if __name__ == '__main__':
     wires = {}
     wires = simulate(circuit, wires)
 
-    #for k, v in sorted(wires.items()):
+    # for k, v in sorted(wires.items()):
     #    print(f'{k}: {v}')
 
     print(f"a: {wires['a']}")

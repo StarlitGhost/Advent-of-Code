@@ -15,11 +15,13 @@ wrapping = {
     'perfumes': 1,
 }
 
+
 def check_sue_p1(sue):
     for prop, amount in sue.items():
         if amount != wrapping[prop]:
             return False
     return True
+
 
 def check_sue_p2(sue):
     for prop, amount in sue.items():
@@ -36,10 +38,14 @@ def check_sue_p2(sue):
 
 if __name__ == '__main__':
     inputs = (line.rstrip('\n') for line in open(sys.argv[1]))
-    
+
     sues = {}
     for i, line in enumerate(inputs):
-        sues[i+1] = {name: int(amount) for name, amount in map(lambda s: s.split(': '), re.sub(r'^Sue \d+: ', '', line).split(', '))}
+        sues[i+1] = {
+            name: int(amount) for name, amount
+            in map(lambda s: s.split(': '),
+                   re.sub(r'^Sue \d+: ', '', line).split(', '))
+        }
 
     for number, sue in sues.items():
         if check_sue_p1(sue):

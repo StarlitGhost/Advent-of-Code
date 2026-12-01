@@ -73,8 +73,9 @@ if __name__ == "__main__":
                                early_out=early_out)
 
     came_from, cost_so_far, last_pos = a_star(start, end)
-    #path_overlay = build_overlay(came_from, start, last_pos)
-    #print(grid.render_with_overlays([path_overlay]))
+    if aoc.args.progress:
+        path_overlay = build_overlay(came_from, start, last_pos)
+        print(grid.render_with_overlays([path_overlay]))
     print('p1 cost:', cost_so_far[last_pos])
 
     neighbours = functools.partial(possible_moves, grid=grid, min_dist=4, max_dist=10)
@@ -84,6 +85,7 @@ if __name__ == "__main__":
                                heuristic=heuristic,
                                early_out=early_out)
     came_from, cost_so_far, last_pos = a_star(start, end)
-    #path_overlay = build_overlay(came_from, start, last_pos)
-    #print(grid.render_with_overlays([path_overlay]))
+    if aoc.args.progress:
+        path_overlay = build_overlay(came_from, start, last_pos)
+        print(grid.render_with_overlays([path_overlay]))
     print('p2 cost:', cost_so_far[last_pos])

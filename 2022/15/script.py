@@ -98,5 +98,5 @@ if __name__ == '__main__':
                     x = i[1][0] + 1
             if no_intersections:
                 end = timer()
-                print(f'part 2: {(x,y)} {x*4000000 + y} {end-start:.6f} seconds')
+                print(f'part 2: {(x, y)} {x*4000000 + y} {end-start:.6f} seconds')
                 exit()

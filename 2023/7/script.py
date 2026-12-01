@@ -37,14 +37,16 @@ def convert_card_joker(card):
 
 def rank_hand(hand):
     # returns [type, c1, c2, c3, c4, c5]
-    rank = [type_rank(hand['cards'])] + [convert_card(card) for card in hand['cards']]
+    rank = ([type_rank(hand['cards'])]
+            + [convert_card(card) for card in hand['cards']])
     # print(hand['cards'], rank)
     return rank
 
 
 def rank_hand_jokers(hand):
     # returns [type, c1, c2, c3, c4, c5]
-    rank = [type_rank(hand['cards'], jokers=True)] + [convert_card_joker(card) for card in hand['cards']]
+    rank = ([type_rank(hand['cards'], jokers=True)]
+            + [convert_card_joker(card) for card in hand['cards']])
     # print(hand['cards'], rank)
     return rank
 

@@ -1,7 +1,6 @@
 import sys
 import re
 import json
-import pprint
 
 
 def reject_red(obj):
@@ -20,6 +19,7 @@ def reject_red(obj):
                 return obj
         case _:
             return obj
+
 
 def sum_numbers(string):
     numbers = re.findall(r'-?\d+', string)

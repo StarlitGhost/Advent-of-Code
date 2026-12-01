@@ -1,5 +1,6 @@
 import sys
 
+
 def process_seq(seq):
     n = 1
     prev = None
@@ -13,6 +14,7 @@ def process_seq(seq):
         prev = c
     new_seq.extend([str(n), str(prev)])
     return new_seq
+
 
 if __name__ == '__main__':
     inputs = [line.rstrip('\n') for line in open(sys.argv[1])]

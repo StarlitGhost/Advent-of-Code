@@ -1,6 +1,5 @@
 import sys
 import functools
-from pprint import pprint
 
 
 class Ingredient:
@@ -21,8 +20,9 @@ def combinations(total, elements):
     if elements == 1:
         return [[total]]
     if elements == 2:
-        return [[i,total-i] for i in range(1, total-elements+2)]
+        return [[i, total-i] for i in range(1, total-elements+2)]
     return [l[:-1] + ab for l in combinations(total, elements-1) for ab in combinations(l[-1], 2)]
+
 
 def score_combo(ingredients, combo):
     props = {}
@@ -37,8 +37,9 @@ def score_combo(ingredients, combo):
             props[name] = 0
 
     score = functools.reduce(lambda x, y: x*y, list(props.values())[:-1])
-    #print(score, props)
+    # print(score, props)
     return score, props
+
 
 def find_best_ratio(ingredients, total_teaspoons, calories=False):
     combos = combinations(total_teaspoons, len(ingredients))
