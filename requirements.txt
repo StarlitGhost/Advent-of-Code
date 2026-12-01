@@ -1,9 +1,11 @@
-advent-of-code-data==2.0.4
-build==1.2.2
-flake8==7.1.1
-pillow==11.0.0
-pre-commit==4.0.1
-pytest==8.3.4
-pytest-runner==6.0.1
-readme-renderer==44.0  # pinned so pypy3 installs of twine will work
-twine==6.0.1
+advent-of-code-data >= 2.2.1, < 2.3
+build >= 1.6.1, < 1.7
+flake8 >= 7.5.0, < 7.6
+pillow >= 13.0.0, < 14
+pre-commit >= 4.7.0, < 4.8
+pytest >= 9.2.0, < 9.3
+pytest-runner >= 6.0.1, < 6.1
+readme-renderer == 44.0  # pinned so pypy3 installs of twine will work
+twine >= 7.0.0, < 7.1
+
+./utils  # my aoc utils library
