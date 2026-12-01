@@ -1,6 +1,6 @@
 repos:
     - repo: https://github.com/LiquidFun/aoc_tiles
-      rev: 0.6.2
+      rev: 0.7.2
       hooks:
         - id: aoc-tiles
           # Optionally use these arguments. Auto add tiles to git adds the tiles to git,
@@ -15,4 +15,4 @@ repos:
             - --exclude-patterns="utils/*,utils/*/*,utils/*/*/*,example*,test*"
             - --what-to-show-on-right-side=checkmark
             - --count-as-solved-when=on_leaderboard
-            - --verbose
+            - --theme=aoc
