@@ -3,16 +3,19 @@ My solutions to the yearly Advents of Code
 
 <!-- AOC TILES BEGIN -->
 <h1 align="center">
-  Advent of Code - 208/554 ⭐
+  Advent of Code - 212/554 ⭐
 </h1>
 <h1 align="center">
-  2026 - 2 ⭐ - Python
+  2026 - 4 ⭐ - Python
 </h1>
 <a href="2026/1/script.py">
   <img src=".aoc_tiles/tiles/2026/01.png" width="203px">
 </a>
+<a href="2026/2/script.py">
+  <img src=".aoc_tiles/tiles/2026/02.png" width="203px">
+</a>
 <h1 align="center">
-  2025 - 6 ⭐ - Python
+  2025 - 8 ⭐ - Python
 </h1>
 <a href="2025/1/script.py">
   <img src=".aoc_tiles/tiles/2025/01.png" width="203px">
@@ -22,6 +25,9 @@ My solutions to the yearly Advents of Code
 </a>
 <a href="2025/3/script.py">
   <img src=".aoc_tiles/tiles/2025/03.png" width="203px">
+</a>
+<a href="None">
+  <img src=".aoc_tiles/tiles/2025/04.png" width="203px">
 </a>
 <h1 align="center">
   2024 - 39 ⭐ - Python
