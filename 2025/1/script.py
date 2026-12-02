@@ -33,6 +33,8 @@ def main():
     print("p1:", p1)
     print("p2:", p2)
 
+    return p1, p2
+
 
 if __name__ == "__main__":
     main()
