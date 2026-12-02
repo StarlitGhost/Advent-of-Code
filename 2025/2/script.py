@@ -45,6 +45,8 @@ def main():
     print("p1:", p1_sum)
     print("p2:", p2_sum)
 
+    return p1_sum, p2_sum
+
 
 if __name__ == "__main__":
     main()

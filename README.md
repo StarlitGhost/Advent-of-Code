@@ -26,7 +26,7 @@ My solutions to the yearly Advents of Code
 <a href="2025/3/script.py">
   <img src=".aoc_tiles/tiles/2025/03.png" width="203px">
 </a>
-<a href="None">
+<a href="2025/4/script.py">
   <img src=".aoc_tiles/tiles/2025/04.png" width="203px">
 </a>
 <h1 align="center">
