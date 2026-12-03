@@ -21,7 +21,7 @@ def aligned_squares(grid):
 def unaligned_squares(grid):
     squares = 0
     for tl in grid.find_all('#'):
-        for tr in grid.find_all_in_region('#', tuple(tl + Vec2(Dir.SE)),
+        for tr in grid.find_all_in_region('#', tuple(tl + Vec2(Dir.E)),
                                           (grid.width(), grid.height())):
             tl_tr = Vec2(tr) - Vec2(tl)
             tl_bl = (tl_tr[1], -tl_tr[0])
@@ -37,9 +37,8 @@ def main():
     grid = Grid(aoc.read_lines())
 
     p1 = aligned_squares(grid)
-    p2 = p1 + unaligned_squares(grid)
-
     print("p1:", p1)
+    p2 = unaligned_squares(grid)
     print("p2:", p2)
 
     return p1, p2
