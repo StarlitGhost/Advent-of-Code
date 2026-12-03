@@ -49,6 +49,20 @@ class Grid:
                 if element == target:
                     yield (x, y)
 
+    def find_in_region(self, target: str, top_left: tuple, bottom_right: tuple,
+                       inclusive: bool = False) -> tuple:
+        for y, row in enumerate(self.grid[top_left[1]:bottom_right[1]]):
+            for x, element in enumerate(row[top_left[0]:bottom_right[0]]):
+                if element == target:
+                    return (x + top_left[0], y + top_left[1])
+
+    def find_all_in_region(self, target: str, top_left: tuple, bottom_right: tuple,
+                           inclusive: bool = False) -> Iterable[tuple]:
+        for y, row in enumerate(self.grid[top_left[1]:bottom_right[1]]):
+            for x, element in enumerate(row[top_left[0]:bottom_right[0]]):
+                if element == target:
+                    yield (x + top_left[0], y + top_left[1])
+
     def expand_for(self, pos: Vec2, fill: str = None):
         if pos.x >= self._width:
             for row in self.grid:
